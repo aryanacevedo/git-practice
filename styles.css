@@ -34,3 +34,15 @@ img {
   display: flex;
   gap: 24px;
 }
+
+.cards {
+  display: flex;
+  gap: 16px; 
+  padding: 24px;
+}
+
+.card {
+  flex: 1; 
+  border: 2px solid #D9541E;
+  padding: 16px; 
+}
